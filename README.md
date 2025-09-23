@@ -1,5 +1,5 @@
 # Super Store Sales Dashboard using Power BI 📊
-**Self Project | Aug '24**
+**Self Project | July'25 - August '25**
 
 This project focuses on developing an interactive dashboard in **Power BI using sales and profit data** from a **SQL** database, enabling real-time insights into key performance indicators **(KPIs)**, sales trends, and forecasted metrics. The dashboard is designed to provide actionable insights for improved decision-making.
 
