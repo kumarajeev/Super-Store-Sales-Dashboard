@@ -67,9 +67,3 @@ To create a dynamic, interactive dashboard that visualizes sales and profit data
 - **Time Series Forecasting**: Applied Exponential Smoothing and ARIMA models for future sales predictions.
 
 ---
-
-## ⚙️ Installation
-
-1. **Clone this repository**:
-   ```bash
-   git clone https://github.com/amudgal21/SuperStore-Sales-Dashboard_-Power-BI.git
